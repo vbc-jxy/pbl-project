@@ -1,0 +1,33 @@
+{
+    "veg": [
+      "Day 1: Oats with nuts and fruits, Dal with rice, Grilled paneer with veggies",
+      "Day 2: Smoothie bowl, Roti with sabzi, Mixed bean salad",
+      "Day 3: Poha, Rajma with rice, Sprouts chaat",
+      "Day 4: Upma, Chole with paratha, Cottage cheese salad",
+      "Day 5: Muesli with yogurt, Dal tadka with jeera rice, Stir-fried vegetables",
+      "Day 6: Idli with sambar, Besan chilla, Vegetable soup",
+      "Day 7: Paratha with curd, Vegetable khichdi, Hummus with pita bread",
+      "Day 8-15: Repeat with variations"
+    ],
+    "non_veg": [
+      "Day 1: Boiled eggs, Chicken curry with rice, Grilled fish",
+      "Day 2: Scrambled eggs, Chicken wrap, Tuna salad",
+      "Day 3: Omelette, Mutton biryani, Prawns stir-fry",
+      "Day 4: Chicken sandwich, Fish curry, Egg salad",
+      "Day 5: Boiled chicken, Tandoori chicken, Grilled fish with quinoa",
+      "Day 6: Egg bhurji, Chicken stew, Baked salmon",
+      "Day 7: Fish cutlet, Grilled turkey, Chicken soup",
+      "Day 8-15: Repeat with variations"
+    ],
+    "vegan": [
+      "Day 1: Smoothie bowl, Quinoa salad, Stir-fried tofu",
+      "Day 2: Avocado toast, Lentil soup, Vegetable curry with rice",
+      "Day 3: Chia pudding, Vegan pasta, Roasted chickpeas",
+      "Day 4: Almond butter toast, Hummus wrap, Mixed vegetable stew",
+      "Day 5: Oatmeal, Vegan Buddha bowl, Grilled mushrooms",
+      "Day 6: Green smoothie, Vegan tacos, Spinach soup",
+      "Day 7: Peanut butter toast, Thai tofu curry, Roasted nuts",
+      "Day 8-15: Repeat with variations"
+    ]
+  }
+  
